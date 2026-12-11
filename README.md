@@ -38,6 +38,18 @@ This repository is only for diff checking use. All valid logs are reserved. Once
 	</thead>
 	<tbody>
 		<tr>
+			<td style="text-align:center;">2026-12-10 10-19-42</td>
+			<td style="text-align:center;">1/2/1</td>
+			<td>
+				CDragon: <br>
+					<ul style="list-style-type: disc; margin-left: 20px;">
+						<li>Latest: 16.23.841.8428 -> 16.24.845.1217</li>
+						<li>PBE: 17.1.846.0050 -> 17.1.846.5341</li>
+					</ul>
+				DDragon: 16.23.1 -> 16.24.1
+			</td>
+		</tr>
+		<tr>
 			<td style="text-align:center;">2026-12-09 07-06-04</td>
 			<td style="text-align:center;">1/2/1</td>
 			<td>
